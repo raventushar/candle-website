@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-alabaster text-ink font-sans antialiased;
+    line-height: 1.5;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+    line-height: 1.2;
+  }
+  ::selection {
+    @apply bg-ink text-alabaster;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-[11px] uppercase tracking-[0.28em] text-taupe font-medium;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-ink text-alabaster px-7 py-3.5 text-[12px] uppercase tracking-[0.18em] font-medium border border-ink transition-all duration-300 hover:bg-transparent hover:text-ink;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 bg-transparent text-ink px-7 py-3.5 text-[12px] uppercase tracking-[0.18em] font-medium border border-ink/30 transition-all duration-300 hover:border-ink hover:bg-ink hover:text-alabaster;
+  }
+  .hairline-t {
+    @apply border-t border-hairline;
+  }
+}
